@@ -1,0 +1,470 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Clase 10: Un Día Típico Italiano - Pasaporte Italiano</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700&display=swap" rel="stylesheet">
+    <style>
+        body {
+            font-family: 'Inter', sans-serif;
+            background-color: #f0f2f5;
+            color: #333;
+            line-height: 1.7;
+        }
+        .header-gradient {
+            background: linear-gradient(90deg, #008C45 0%, #F4F5F0 50%, #CD212A 100%);
+        }
+        table {
+            width: 100%;
+            border-collapse: collapse;
+            margin: 20px 0;
+            background-color: white;
+            border-radius: 8px;
+            overflow: hidden;
+            box-shadow: 0 4px 6px -1px rgba(0, 0, 0, 0.1);
+        }
+        th, td {
+            border: 1px solid #e5e7eb;
+            padding: 12px;
+            text-align: left;
+            vertical-align: middle;
+        }
+        th {
+            background-color: #008C45;
+            color: white;
+            font-weight: 600;
+            text-transform: uppercase;
+            font-size: 0.75rem;
+            letter-spacing: 0.05em;
+        }
+        tr:nth-child(even) {
+            background-color: #f9fafb;
+        }
+        .ipa {
+            font-family: monospace;
+            color: #3498db;
+            font-weight: bold;
+        }
+        .pronuncia-guia {
+            font-style: italic;
+            color: #666;
+            font-size: 0.85em;
+            display: block;
+        }
+        .audio-btn {
+            background: none;
+            border: none;
+            cursor: pointer;
+            font-size: 1.2em;
+            color: #3498db;
+            transition: transform 0.2s;
+            padding: 2px;
+            display: inline-flex;
+            align-items: center;
+        }
+        .audio-btn:hover {
+            transform: scale(1.2);
+        }
+        .nota-gramatical, .bloco-cultural {
+            background: #fdfbeA;
+            border-left: 5px solid #008C45;
+            padding: 20px;
+            margin: 25px 0;
+            border-radius: 0 8px 8px 0;
+        }
+        .nota-dica {
+            background: #fff0f1;
+            border-left: 5px solid #CD212A;
+            padding: 20px;
+            margin: 25px 0;
+            border-radius: 0 8px 8px 0;
+        }
+        .gabarito-oculto {
+            background-color: #b21b22;
+            color: #b21b22;
+            border-radius: 4px;
+            padding: 2px 6px;
+            font-weight: bold;
+            transition: all 0.3s;
+            cursor: pointer;
+            user-select: none;
+        }
+        .gabarito-oculto:hover {
+            background-color: #fff0f1;
+            color: #b21b22;
+        }
+        .traduccion-pequena {
+            font-size: 0.8em;
+            color: #666;
+            font-style: italic;
+        }
+    </style>
+</head>
+<body class="p-4 md:p-8">
+
+    <!-- BOTÓN VOLVER -->
+    <div class="max-w-6xl mx-auto mb-6">
+        <a href="https://espaco-liberdade.github.io/ESP-ITA" class="inline-flex items-center text-[#3498db] font-semibold hover:underline">
+            ← Volver al Menú
+        </a>
+    </div>
+
+    <!-- TÍTULO PRINCIPAL -->
+    <header class="max-w-6xl mx-auto mb-10 text-center">
+        <div class="header-gradient p-1 rounded-lg shadow-lg">
+            <div class="bg-white p-6 rounded-md">
+                <h1 class="text-3xl md:text-4xl font-bold text-gray-800 uppercase tracking-tight">
+                    📘 Clase 10: Un Día Típico Italiano 🇮🇹<br>
+                    <span class="text-2xl text-gray-500 font-normal">(Una Giornata Tipica Italiana)</span>
+                </h1>
+            </div>
+        </div>
+    </header>
+
+    <main class="max-w-6xl mx-auto space-y-12">
+        
+        <!-- 1. INTRODUCCIÓN -->
+        <section class="bg-white p-6 md:p-8 rounded-xl shadow-sm border border-gray-100">
+            <h2 class="text-2xl font-bold text-[#005a2c] border-b-2 border-[#CD212A] pb-2 mb-6">1. Introducción</h2>
+            <div class="space-y-4 text-gray-700 leading-relaxed text-justify">
+                <p><em>¡Complimenti! <span class="traduccion-pequena">(¡Felicitaciones!)</span></em> Has llegado a la clase final del Módulo 1. Hoy es el día de juntar todas las piezas del rompecabezas. Vamos a hacer un gran repaso de todo el contenido del nivel A1, siguiendo la narrativa de un día típico en Italia, de la mañana a la noche.</p>
+                <p>Esta clase integrará el vocabulario y las estructuras gramaticales que aprendimos en las últimas nueve lecciones: verbos esenciales, artículos, posesivos, preposiciones, verbos reflexivos y mucho más. El objetivo es ver cómo funciona el idioma de forma conectada y natural en el día a día. Al final, tendrás una visión clara de todo tu progreso y estarás listo/a para el siguiente nivel. <em>¿Sei pronto/a a mettere tutto insieme? <span class="traduccion-pequena">(¿Estás listo/a para juntarlo todo?)</span></em></p>
+            </div>
+        </section>
+
+        <!-- 2. VOCABULARIO CLAVE -->
+        <section class="bg-white p-6 md:p-8 rounded-xl shadow-sm border border-gray-100">
+            <h2 class="text-2xl font-bold text-[#005a2c] border-b-2 border-[#CD212A] pb-2 mb-6 text-center md:text-left">2. Vocabulario clave: Verbos y Conectores de la Rutina</h2>
+            <div class="overflow-x-auto">
+                <table>
+                    <thead>
+                        <tr>
+                            <th>Italiano + Audio</th>
+                            <th>Traducción / Pronunciación</th>
+                            <th>Italiano + Audio</th>
+                            <th>Traducción / Pronunciación</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                        <tr>
+                            <td><div class="flex items-center justify-between font-bold">Iniziare / Cominciare <button class="audio-btn" onclick="playAudio('Iniziare')">🔊</button></div></td>
+                            <td>Iniciar / Empezar<br><span class="ipa">/i.nitˈtsja.re/</span><br><span class="pronuncia-guia">(I-ni-TSIÁ-re)</span></td>
+                            <td><div class="flex items-center justify-between font-bold">Prima (di) <button class="audio-btn" onclick="playAudio('Prima')">🔊</button></div></td>
+                            <td>Antes (de)<br><span class="ipa">/ˈpri.ma/</span><br><span class="pronuncia-guia">(PRÍ-ma)</span></td>
+                        </tr>
+                        <tr>
+                            <td><div class="flex items-center justify-between font-bold">Finire <button class="audio-btn" onclick="playAudio('Finire')">🔊</button></div></td>
+                            <td>Terminar<br><span class="ipa">/fiˈni.re/</span><br><span class="pronuncia-guia">(Fi-NÍ-re)</span></td>
+                            <td><div class="flex items-center justify-between font-bold">Dopo (di) <button class="audio-btn" onclick="playAudio('Dopo')">🔊</button></div></td>
+                            <td>Después (de)<br><span class="ipa">/ˈdɔ.po/</span><br><span class="pronuncia-guia">(DÓ-po)</span></td>
+                        </tr>
+                        <tr>
+                            <td><div class="flex items-center justify-between font-bold">Lavorare <button class="audio-btn" onclick="playAudio('Lavorare')">🔊</button></div></td>
+                            <td>Trabajar<br><span class="ipa">/la.voˈra.re/</span><br><span class="pronuncia-guia">(La-vo-RÁ-re)</span></td>
+                            <td><div class="flex items-center justify-between font-bold">Poi <button class="audio-btn" onclick="playAudio('Poi')">🔊</button></div></td>
+                            <td>Luego, Después<br><span class="ipa">/ˈpɔi/</span><br><span class="pronuncia-guia">(Pói)</span></td>
+                        </tr>
+                        <tr>
+                            <td><div class="flex items-center justify-between font-bold">Pranzare <button class="audio-btn" onclick="playAudio('Pranzare')">🔊</button></div></td>
+                            <td>Almorzar<br><span class="ipa">/pranˈdza.re/</span><br><span class="pronuncia-guia">(Pran-DZÁ-re)</span></td>
+                            <td><div class="flex items-center justify-between font-bold">Allora <button class="audio-btn" onclick="playAudio('Allora')">🔊</button></div></td>
+                            <td>Entonces, En ese momento<br><span class="ipa">/alˈlo.ra/</span><br><span class="pronuncia-guia">(Al-LÓ-ra)</span></td>
+                        </tr>
+                        <tr>
+                            <td><div class="flex items-center justify-between font-bold">Cenare <button class="audio-btn" onclick="playAudio('Cenare')">🔊</button></div></td>
+                            <td>Cenar<br><span class="ipa">/tʃeˈna.re/</span><br><span class="pronuncia-guia">(Tche-NÁ-re)</span></td>
+                            <td><div class="flex items-center justify-between font-bold">Mentre <button class="audio-btn" onclick="playAudio('Mentre')">🔊</button></div></td>
+                            <td>Mientras<br><span class="ipa">/ˈmen.tre/</span><br><span class="pronuncia-guia">(MÊN-tre)</span></td>
+                        </tr>
+                        <tr>
+                            <td><div class="flex items-center justify-between font-bold">Tornare <button class="audio-btn" onclick="playAudio('Tornare')">🔊</button></div></td>
+                            <td>Volver, Regresar<br><span class="ipa">/torˈna.re/</span><br><span class="pronuncia-guia">(Tor-NÁ-re)</span></td>
+                            <td><div class="flex items-center justify-between font-bold">Verso <button class="audio-btn" onclick="playAudio('Verso')">🔊</button></div></td>
+                            <td>Hacia, Alrededor de<br><span class="ipa">/ˈvɛr.so/</span><br><span class="pronuncia-guia">(VÉR-so)</span></td>
+                        </tr>
+                        <tr>
+                            <td><div class="flex items-center justify-between font-bold">Uscire <button class="audio-btn" onclick="playAudio('Uscire')">🔊</button></div></td>
+                            <td>Salir<br><span class="ipa">/uʃˈʃi.re/</span><br><span class="pronuncia-guia">(U-SHÍ-re)</span></td>
+                            <td><div class="flex items-center justify-between font-bold">Fino a <button class="audio-btn" onclick="playAudio('Fino a')">🔊</button></div></td>
+                            <td>Hasta<br><span class="ipa">/ˈfi.no a/</span><br><span class="pronuncia-guia">(FÍ-no a)</span></td>
+                        </tr>
+                        <tr>
+                            <td><div class="flex items-center justify-between font-bold">Incontrare <button class="audio-btn" onclick="playAudio('Incontrare')">🔊</button></div></td>
+                            <td>Encontrar<br><span class="ipa">/in.konˈtra.re/</span><br><span class="pronuncia-guia">(In-con-TRÁ-re)</span></td>
+                            <td><div class="flex items-center justify-between font-bold">Durante <button class="audio-btn" onclick="playAudio('Durante')">🔊</button></div></td>
+                            <td>Durante<br><span class="ipa">/duˈran.te/</span><br><span class="pronuncia-guia">(Du-RÁN-te)</span></td>
+                        </tr>
+                        <tr>
+                            <td><div class="flex items-center justify-between font-bold">Riposare <button class="audio-btn" onclick="playAudio('Riposare')">🔊</button></div></td>
+                            <td>Descansar<br><span class="ipa">/ri.poˈza.re/</span><br><span class="pronuncia-guia">(Ri-po-ZÁ-re)</span></td>
+                            <td><div class="flex items-center justify-between font-bold">Insieme <button class="audio-btn" onclick="playAudio('Insieme')">🔊</button></div></td>
+                            <td>Juntos<br><span class="ipa">/inˈsjɛ.me/</span><br><span class="pronuncia-guia">(In-SIÉ-me)</span></td>
+                        </tr>
+                        <tr>
+                            <td><div class="flex items-center justify-between font-bold">Dormire <button class="audio-btn" onclick="playAudio('Dormire')">🔊</button></div></td>
+                            <td>Dormir<br><span class="ipa">/dorˈmi.re/</span><br><span class="pronuncia-guia">(Dor-MÍ-re)</span></td>
+                            <td><div class="flex items-center justify-between font-bold">Da solo/a <button class="audio-btn" onclick="playAudio('Da solo')">🔊</button></div></td>
+                            <td>Solo/a<br><span class="ipa">/da ˈso.lo/</span><br><span class="pronuncia-guia">(Da SÔ-lo/a)</span></td>
+                        </tr>
+                    </tbody>
+                </table>
+            </div>
+        </section>
+
+        <!-- 3. GRAMÁTICA ESENCIAL -->
+        <section class="bg-white p-6 md:p-8 rounded-xl shadow-sm border border-gray-100">
+            <h2 class="text-2xl font-bold text-[#005a2c] border-b-2 border-[#CD212A] pb-2 mb-6 uppercase">3. Riepilogo Grammaticale (Resumen Gramatical)</h2>
+            
+            <div class="nota-gramatical">
+                <h4 class="font-bold text-lg mb-4 text-[#005a2c]">💡 Riepilogo del Livello A1</h4>
+                <p class="mb-4">En este primer módulo, hemos construido la base de tu viaje en el italiano. Aquí tienes un resumen de los puntos gramaticales más importantes que has aprendido:</p>
+                <ul class="list-disc list-inside space-y-2 text-sm text-gray-700">
+                    <li><strong>Verbos Esenciales (Essere e Avere):</strong> Has aprendido a conjugar y usar los dos verbos más importantes, para identificarte (<em>Io sono...</em>) y para expresar posesión y edad (<em>Io ho...</em>).</li>
+                    <li><strong>Presente Indicativo:</strong> Has aprendido a conjugar verbos regulares terminados en -ARE, -ERE, e -IRE, además de varios verbos irregulares cruciales (<em>andare, venire, fare, potere, volere, dovere</em>).</li>
+                    <li><strong>Artículos:</strong> Sabes usar los artículos definidos (<em>il, lo, la...</em>) e indefinidos (<em>un, uno, una...</em>), concordando con el género y el número de los sustantivos.</li>
+                    <li><strong>Sustantivos y Adjetivos:</strong> Sabes identificar el género y formar el plural de la mayoría de los sustantivos, y sabes que los adjetivos deben concordar con ellos (<em>un libro interessant<strong>e</strong>, una casa bell<strong>a</strong></em>).</li>
+                    <li><strong>Verbos Reflexivos:</strong> Has aprendido a describir tu rutina personal usando las partículas <strong>mi, ti, si, ci, vi, si</strong> (<em>Mi sveglio, ti lavi...</em>).</li>
+                    <li><strong>Adjetivos Posesivos:</strong> Sabes cómo indicar posesión (<em>il mio libro, mia sorella</em>), recordando la regla especial para la familia.</li>
+                    <li><strong>Preposiciones y Partitivos:</strong> Has dado los primeros pasos en el uso de las preposiciones simples (<em>vado <strong>a</strong> Roma, sono <strong>in</strong> Italia, vengo <strong>da</strong> casa</em>) y de los partitivos para indicar cantidades indefinidas (<em>vorrei <strong>del</strong> pane</em>).</li>
+                    <li><strong>Hacer Preguntas:</strong> Has aprendido las palabras interrogativas (<em>Chi?, Cosa?, Dove?, Quando?, Come?, Perché?</em>) para iniciar y mantener una conversación.</li>
+                </ul>
+                <p class="mt-4 font-bold text-[#CD212A]">Con esta base, ya eres capaz de presentarte, describir tu entorno, hablar de tu rutina, hacer compras y organizar citas sencillas. <em>¡Ottimo lavoro! <span class="traduccion-pequena">(¡Excelente trabajo!)</span></em></p>
+            </div>
+        </section>
+
+        <!-- 4. FRASES ESENCIALES (3 COLUMNAS - 50 FRASES) -->
+        <section class="bg-white p-6 md:p-8 rounded-xl shadow-sm border border-gray-100">
+            <h2 class="text-2xl font-bold text-[#005a2c] border-b-2 border-[#CD212A] pb-2 mb-6 uppercase">4. Frases Esenciales: Una Giornata Tipica</h2>
+            <div class="overflow-x-auto">
+                <table class="text-sm">
+                    <thead>
+                        <tr>
+                            <th>ITALIANO + ÁUDIO</th>
+                            <th>TRANSCRIÇÃO IPA + SIMPLIFICADA</th>
+                            <th>TRADUCCIÓN</th>
+                        </tr>
+                    </thead>
+                    <tbody id="phrases-container">
+                        <script>
+                            const aula10Phrases = [
+                                ["La mia giornata inizia sempre presto.", "/la ˈmi.a dʒorˈna.ta iˈnit.tsja ˈsɛm.pre ˈprɛ.sto/", "(La MÍ-a djor-NÁ-ta i-NÍ-tsia SÊM-pre PRÉS-to)", "Mi día empieza siempre temprano."],
+                                ["Di solito mi sveglio alle sette meno un quarto.", "/di ˈsɔ.li.to mi ˈzveʎ.ʎo ˈal.le ˈsɛt.te ˈme.no un ˈkwar.to/", "(Di SÓ-li-to mi ZVÉ-lho ÁL-le SÉT-te MÊ-no un QUÁR-to)", "Normalmente me despierto a las 6:45."],
+                                ["La prima cosa che faccio è bere un caffè.", "/la ˈpri.ma ˈkɔ.za ke ˈfat.tʃo ɛ ˈbe.re un kafˈfɛ/", "(La PRÍ-ma CÓ-za ke FÁ-tcho é BÊ-re un caf-FÉ)", "Lo primero que hago es beber un café."],
+                                ["Poi mi faccio una doccia veloce.", "/ˈpɔi mi ˈfat.tʃo ˈu.na ˈdot.tʃa veˈlo.tʃe/", "(Pói mi FÁ-tcho Ú-na DÓT-tcha ve-LÔ-tche)", "Luego me doy una ducha rápida."],
+                                ["Dopo la doccia, mi vesto.", "/ˈdɔ.po la ˈdot.tʃa mi ˈve.sto/", "(DÓ-po la DÓT-tcha, mi VÊS-to)", "Después de la ducha, me visto."],
+                                ["Faccio colazione in cucina con la mia famiglia.", "/ˈfat.tʃo ko.latˈtsjo.ne in kuˈtʃi.na kon la ˈmi.a faˈmiʎ.ʎa/", "(FÁ-tcho co-la-TSIÓ-ne in cu-TCHÍ-na con la MÍ-a fa-MÍ-lha)", "Desayuno en la cocina con mi familia."],
+                                ["Mangio dei biscotti e bevo del latte.", "/ˈman.dʒo dei biˈskɔt.ti e ˈbe.vo del ˈlat.te/", "(MÁN-djo déi bis-CÓT-ti e BÊ-vo del LÁT-te)", "Como unas galletas y bebo un poco de leche."],
+                                ["Mio figlio deve andare a scuola.", "/ˈmi.o ˈfiʎ.ʎo ˈde.ve anˈda.re a ˈskwɔ.la/", "(MÍ-o FÍ-lho DÊ-ve an-DÁ-re a SKUÔ-la)", "Mi hijo tiene que ir a la escuela."],
+                                ["Lo accompagno sempre io con la macchina.", "/lo ak.komˈpaɲ.ɲo ˈsɛm.pre ˈi.o kon la ˈmak.ki.na/", "(Lo ak-kom-PÁ-nho SÊM-pre Í-o con la MÁK-ki-na)", "Siempre lo acompaño yo con el coche."],
+                                ["Dopo, vado al lavoro in ufficio.", "/ˈdɔ.po ˈva.do al laˈvo.ro in ufˈfi.tʃo/", "(DÓ-po, VÁ-do al la-VÔ-ro in uf-FÍ-tcho)", "Después, voy al trabajo en la oficina."],
+                                ["Lavoro dalle nove alle cinque.", "/laˈvo.ro ˈdal.le ˈnɔ.ve ˈal.le ˈtʃiŋ.kwe/", "(La-VÔ-ro DÁL-le NÓ-ve ÁL-le TCHÍN-que)", "Trabajo de nueve a cinco."],
+                                ["C'è molto da fare oggi.", "/tʃɛ ˈmol.to da ˈfa.re ˈɔd.dʒi/", "(Tché MÓL-to da FÁ-re Ó-dji)", "Hay mucho que hacer hoy."],
+                                ["A mezzogiorno faccio una pausa.", "/a med.dzoˈdʒor.no ˈfat.tʃo ˈu.na ˈpau.za/", "(A me-dzo-DJÓR-no FÁ-tcho Ú-na PÁU-za)", "Al mediodía hago una pausa."],
+                                ["Pranzo con i miei colleghi in un piccolo ristorante.", "/ˈpran.dzo kon i ˈmjɛ.i kolˈlɛ.ɡi in um ˈpik.ko.lo ri.stoˈran.te/", "(PRÁN-dzo con i miêi col-LÉ-gui in um PÍC-co-lo ris-to-RÁN-te)", "Almuerzo con mis colegas en un pequeño restaurante."],
+                                ["Cosa prendi? Io prendo della pasta.", "/ˈkɔ.za ˈprɛn.di ˈi.o ˈprɛn.do ˈdel.la ˈpa.sta/", "(CÓ-za PRÊN-di? Í-o PRÊN-do DÉL-la PÁS-ta)", "¿Qué tomas? Yo tomo un poco de pasta."],
+                                ["Dopo il lavoro, devo fare la spesa.", "/ˈdɔ.po il laˈvo.ro ˈde.vo ˈfa.re la ˈspe.za/", "(DÓ-po il la-VÔ-ro, DÊ-vo FÁ-re la SPÊ-za)", "Después del trabajo, tengo que hacer la compra."],
+                                ["Torno a casa verso le sei e mezza.", "/ˈtor.no a ˈka.za ˈvɛr.so le ˈsɛi e ˈmɛd.dza/", "(TÓR-no a KÁ-za VÉR-so le SÉI e MÉ-dza)", "Vuelvo a casa hacia las seis y media."],
+                                ["La sera mi piace rilassarmi un po'.", "/la ˈse.ra mi ˈpja.tʃe ri.lasˈsar.mi um pɔ/", "(La SÊ-ra mi PIÁ-tche ri-las-SÁR-mi um pó)", "Por la noche me gusta relajarme un poco."],
+                                ["Leggo un libro sul mio divano.", "/ˈlɛɡ.ɡo un ˈli.bro sul ˈmi.o diˈva.no/", "(LÉG-go un LÍ-bro sul MÍ-o di-VÁ-no)", "Leo un libro en mi sofá."],
+                                ["A che ora ceniamo stasera?", "/a ke ˈo.ra tʃeˈnja.mo staˈse.ra/", "(A ke Ô-ra tche-NIÁ-mo sta-SÊ-ra?)", "¿A qué hora cenamos esta noche?"],
+                                ["Ceniamo alle otto.", "/tʃeˈnja.mo ˈal.le ˈɔt.to/", "(Tche-NIÁ-mo ÁL-le ÓT-to)", "Cenamos a las ocho."],
+                                ["Mia moglie prepara una cena deliziosa.", "/ˈmi.a ˈmoʎ.ʎe preˈpa.ra ˈu.na ˈtʃe.na de.litˈtsjo.za/", "(MÍ-a MÔ-lhe pre-PÁ-ra Ú-na TCHÊ-na de-li-TSIÓ-za)", "Mi esposa prepara una cena deliciosa."],
+                                ["Dopo cena, guardiamo un film tutti insieme.", "/ˈdɔ.po ˈtʃe.na ɡwarˈdja.mo um ˈfilm ˈtut.ti inˈsjɛ.me/", "(DÓ-po TCHÊ-na guar-DIÁ-mo um film TÚT-ti in-SIÉ-me)", "Después de cenar, vemos una película todos juntos."],
+                                ["I bambini devono andare a letto presto.", "/i bamˈbi.ni ˈde.vo.no anˈda.re a ˈlɛt.to ˈprɛ.sto/", "(I bam-BÍ-ni DÊ-vo-no an-DÁ-re a LÉT-to PRÉS-to)", "Los niños deben irse a la cama pronto."],
+                                ["Vado a dormire verso le undici.", "/ˈva.do a dorˈmi.re ˈvɛr.so le ˈun.di.tʃi/", "(VÁ-do a dor-MÍ-re VÉR-so le ÚN-di-tchi)", "Me voy a dormir hacia las once."],
+                                ["Nel fine settimana la routine è diversa.", "/nel ˈfi.ne set.tiˈma.na la ruˈtin ɛ diˈvɛr.sa/", "(Nel FÍ-ne set-ti-MÁ-na la ru-TÍN é di-VÉR-sa)", "El fin de semana la rutina es diferente."],
+                                ["Il sabato usciamo con i nostri amici.", "/il ˈsa.ba.to uʃˈʃa.mo kon i ˈnɔ.stri aˈmi.tʃi/", "(Il SÁ-ba-to u-SHÁ-mo con i NÓS-tri a-MÍ-tchi)", "El sábado salimos con nuestros amigos."],
+                                ["Qualche volta andiamo al cinema.", "/ˈkwal.ke ˈvɔl.ta anˈdja.mo al ˈtʃi.ne.ma/", "(QUÁL-ke VÓL-ta an-DIÁ-mo al TCHÍ-ne-ma)", "A veces vamos al cine."],
+                                ["La domenica pranziamo sempre dai nonni.", "/la doˈme.ni.ka pranˈdza.mo ˈsɛm.pre dai ˈnɔn.ni/", "(La do-MÊ-ni-ca pran-DZÁ-mo SÊM-pre dái NÓN-ni)", "El domingo siempre comemos en casa de los abuelos."],
+                                ["Mia nonna prepara delle lasagne buonissime.", "/ˈmi.a ˈnɔn.na preˈpa.ra ˈdel.le laˈzaɲ.ɲe bwoˈnis.si.me/", "(MÍ-a NÓN-na pre-PÁ-ra DÉL-le la-ZÁ-nhe buo-NÍS-si-me)", "Mi abuela prepara unas lasañas buenísimas."],
+                                ["Cosa fai oggi pomeriggio? Sei libero?", "/ˈkɔ.za ˈfai ˈɔd.dʒi po.meˈrid.dʒo ˈsɛi ˈli.be.ro/", "(CÓ-za fái Ó-dji po-me-RÍ-djo? Séi LÍ-be-ro?)", "¿Qué haces esta tarde? ¿Estás libre?"],
+                                ["No, devo andare dal medico.", "/ˈnɔ ˈde.vo anˈda.re dal ˈmɛ.di.ko/", "(Nó, DÊ-vo an-DÁ-re dal MÉ-di-co)", "No, tengo que ir al médico."],
+                                ["In Italia, la vita ha un ritmo diverso.", "/in iˈta.lja la ˈvi.ta a un ˈrit.mo diˈvɛr.so/", "(In i-TÁ-lia, la VÍ-ta á un RÍT-mo di-VÉR-so)", "En Italia, la vida tiene un ritmo diferente."],
+                                ["Mi piace la mia routine quotidiana.", "/mi ˈpja.tʃe la ˈmi.a ruˈtin kwo.tiˈdja.na/", "(Mi PIÁ-tche la MÍ-a ru-TÍN quo-ti-DIÁ-na)", "Me gusta mi rutina diaria."],
+                                ["Hai tempo per un caffè?", "/ˈai ˈtɛm.po per un kafˈfɛ/", "(Ái TÊM-po per un caf-FÉ?)", "¿Tienes tiempo para un café?"],
+                                ["Certo, ho dieci minuti liberi.", "/ˈtʃɛr.to ɔ ˈdjɛ.tʃi miˈnu.ti ˈli.be.ri/", "(TCHÉR-to, ó DIÉ-tchi mi-NÚ-ti LÍ-be-ri)", "Claro, tengo diez minutos libres."],
+                                ["Dopo il lavoro, sono sempre molto stanco.", "/ˈdɔ.po il laˈvo.ro ˈso.no ˈsɛm.pre ˈmol.to ˈstaŋ.ko/", "(DÓ-po il la-VÔ-ro, SÔ-no SÊM-pre MÓL-to STÁN-co)", "Después del trabajo, estoy siempre muy cansado."],
+                                ["Mia figlia fa i compiti nella sua camera.", "/ˈmi.a ˈfiʎ.ʎa fa i ˈkom.pi.ti ˈnel.la ˈsu.a ˈka.me.ra/", "(MÍ-a FÍ-lha fá i CÓM-pi-ti NÉL-la SÚ-a CÁ-me-ra)", "Mi hija hace los deberes en su habitación."],
+                                ["Cosa mangiamo? C'è del pollo in frigo.", "/ˈkɔ.za manˈdʒa.mo tʃɛ del ˈpol.lo in ˈfri.ɡo/", "(CÓ-za man-DJÁ-mo? Tché del PÓL-lo in FRÍ-go)", "¿Qué comemos? Hay pollo en la nevera."],
+                                ["La mattina ho sempre fretta.", "/la matˈti.na ɔ ˈsɛm.pre ˈfret.ta/", "(La mat-TÍ-na ó SÊM-pre FRÉT-ta)", "Por la mañana siempre tengo prisa."],
+                                ["Non mi piace alzarmi presto la domenica.", "/non mi ˈpja.tʃe alˈtsar.mi ˈprɛ.sto la doˈme.ni.ka/", "(Non mi PIÁ-tche al-TSÁR-mi PRÉS-to la do-MÊ-ni-ca)", "No me gusta levantarme pronto el domingo."],
+                                ["Mio marito torna a casa tardi la sera.", "/ˈmi.o maˈri.to ˈtor.na a ˈka.za ˈtar.di la ˈse.ra/", "(MÍ-o ma-RÍ-to TÓR-na a KÁ-za TÁR-di la SÊ-ra)", "Mi marido vuelve a casa tarde por la noche."],
+                                ["Ogni giorno imparo delle parole nuove.", "/ˈoɲ.ɲi ˈdʒor.no imˈpa.ro ˈdel.le paˈrɔ.le ˈnwɔ.ve/", "(Ô-nhi DJÓR-no im-PÁ-ro DÉL-le pa-RÓ-le NUÔ-ve)", "Cada día aprendo palabras nuevas."],
+                                ["La mia vita è un po' noiosa.", "/la ˈmi.a ˈvi.ta ɛ um pɔ noˈjo.za/", "(La MÍ-a VÍ-ta é um pó noi-Ó-za)", "Mi vida es un poco aburrida."],
+                                ["Voglio fare qualcosa di diverso.", "/ˈvɔʎ.ʎo ˈfa.re kwalˈkɔ.za di diˈvɛr.so/", "(VÓ-lho FÁ-re qual-CÓ-za di di-VÉR-so)", "Quiero hacer algo diferente."],
+                                ["Per esempio, andare in montagna.", "/per eˈzɛm.pjo anˈda.re in monˈtaɲ.ɲa/", "(Per e-ZÊM-pio, an-DÁ-re in mon-TÁ-nha)", "Por ejemplo, ir a la montaña."],
+                                ["O visitare una città nuova.", "/o vi.ziˈta.re ˈu.na tʃitˈta ˈnwɔ.va/", "(O vi-zi-TÁ-re Ú-na tchi-TÁ NUÔ-va)", "O visitar una ciudad nueva."],
+                                ["La vita in Italia è bella.", "/la ˈvi.ta in iˈta.lja ɛ ˈbɛl.la/", "(La VÍ-ta in i-TÁ-lia é BÉL-la)", "La vida en Italia es bella."],
+                                ["C'è sempre qualcosa da fare o da vedere.", "/tʃɛ ˈsɛm.pre kwalˈkɔ.za da ˈfa.re o da veˈde.re/", "(Tché SÊM-pre qual-CÓ-za da FÁ-re o da ve-DÊ-re)", "Siempre hay algo que hacer o que ver."],
+                                ["E così finisce la mia giornata.", "/e koˈsi fiˈni.ʃe la ˈmi.a dʒorˈna.ta/", "(E co-ZÍ fi-NÍ-she la MÍ-a djor-NÁ-ta)", "Y así termina mi día."]
+                            ];
+
+                            const phraseTbody = document.getElementById('phrases-container');
+                            aula10Phrases.forEach((p, i) => {
+                                const row = document.createElement('tr');
+                                row.innerHTML = `
+                                    <td class="font-medium">
+                                        <div class="flex items-center gap-2">
+                                            <span>${i+1}. ${p[0]}</span>
+                                            <button class="audio-btn" onclick="playAudio('${p[0]}')">🔊</button>
+                                        </div>
+                                    </td>
+                                    <td>
+                                        <span class="ipa">${p[1]}</span>
+                                        <span class="pronuncia-guia">${p[2]}</span>
+                                    </td>
+                                    <td class="text-gray-600 text-sm">${p[3]}</td>
+                                `;
+                                phraseTbody.appendChild(row);
+                            });
+                        </script>
+                    </tbody>
+                </table>
+            </div>
+        </section>
+
+        <!-- 5. TEXTO PARA ANÁLISIS -->
+        <section class="bg-white p-6 md:p-8 rounded-xl shadow-sm border border-gray-100">
+            <h2 class="text-2xl font-bold text-[#005a2c] border-b-2 border-[#CD212A] pb-2 mb-6 text-center md:text-left">5. Texto para Análisis: Il Rito del Caffè</h2>
+            <div class="space-y-4 text-gray-700 leading-relaxed text-justify text-sm">
+                <p><strong>Lectura en Italiano:</strong></p>
+                <p class="bg-gray-50 p-4 rounded-lg italic border-l-4 border-[#008C45]">
+                    Per un italiano, la giornata è scandita da piccoli riti, e il più importante è probabilmente quello del caffè. Non è solo una bevanda, è una necessità e un momento sociale. La mattina, la prima cosa è un caffè a casa, spesso con la moka. Durante il giorno, però, il caffè si beve "al bar". Si entra, si chiede "un caffè, per favore", lo si beve in piedi, al bancone, in circa trenta secondi, si paga e si esce. È una pausa rapida ed efficiente. Il caffè italiano è l'espresso: corto, forte e intenso. Chiedere un "caffè americano" o un "caffè lungo" è possibile, ma non è la norma. Dopo pranzo e dopo cena, il caffè è quasi obbligatorio per aiutare la digestione. Un italiano medio beve tre o quattro caffè al giorno. È un filo conduttore che unisce i vari momenti della giornata, un'abitudine che è parte integrante dell'identità nazionale.
+                </p>
+                <div class="mt-6">
+                    <p class="font-bold">Pregunta: ¿Cómo bebe la mayoría de los italianos el café en el bar durante el día?</p>
+                    <ol class="list-[upper-alpha] list-inside mt-2 space-y-1">
+                        <li>Sentados en una mesa, lentamente, por al menos media hora.</li>
+                        <li>De pie, en la barra, de forma muy rápida.</li>
+                        <li>Piden para llevar (da asporto) en un vaso grande.</li>
+                    </ol>
+                    <p class="mt-4"><strong>Respuesta:</strong> <span class="gabarito-oculto">Respuesta correcta: B</span></p>
+                </div>
+            </div>
+        </section>
+
+        <!-- 6. EJERCICIOS DE FIJACIÓN -->
+        <section class="bg-[#f4f9ff] p-6 md:p-8 rounded-xl border border-[#d1e3ff]">
+            <h2 class="text-2xl font-bold text-[#005a2c] mb-6 flex items-center uppercase">📝 6. Ejercicios de Fijación</h2>
+            <ol class="space-y-6">
+                <li>1. Completa la frase: "Ieri _________ (io/andare) al mercato." (Verbo en presente, imagina una narración) -> <span class="gabarito-oculto">vado</span></li>
+                <li>2. Elige la preposición correcta: "Vado a vivere (a/in) Francia." -> <span class="gabarito-oculto">in</span></li>
+                <li>3. Conjuga el verbo reflexivo: "A che ora (tu/svegliarsi) la mattina?" -> <span class="gabarito-oculto">ti svegli</span></li>
+                <li>4. Usa el partitivo correcto: "Per favore, vorrei _________ acqua naturale." -> <span class="gabarito-oculto">dell'</span></li>
+                <li>5. ¿Cuál es el posesivo correcto? "Ho parlato con (il mio/mio) padre." -> <span class="gabarito-oculto">mio</span></li>
+                <li>6. Usa `c'è` o `ci sono`: "Quanti studenti _________ in classe?" -> <span class="gabarito-oculto">ci sono</span></li>
+                <li>7. Completa con el verbo modal: "Stasera non _________ (io/potere) uscire." -> <span class="gabarito-oculto">posso</span></li>
+                <li>8. Traduce al italiano: "¿Qué hora es? Son las 3:30." -> <span class="gabarito-oculto">Che ore sono? Sono le tre e mezza.</span></li>
+                <li>9. Elige el verbo correcto: "Sei a casa? Allora (vado/vengo) da te." -> <span class="gabarito-oculto">vengo</span></li>
+                <li>10. Usa el posesivo correcto: "Questi sono (le loro/loro) macchine." -> <span class="gabarito-oculto">le loro</span></li>
+            </ol>
+        </section>
+
+        <!-- 7. SISTEMA DE AUDIO -->
+        <section class="bg-white p-6 md:p-8 rounded-xl shadow-sm border border-gray-100">
+            <h2 class="text-2xl font-bold text-[#005a2c] border-b-2 border-[#CD212A] pb-2 mb-6 uppercase">7. Sistema de Audio y Práctica</h2>
+            <p class="text-gray-700">Utiliza los botones de audio 🔊 en cada sección para escuchar la pronunciación nativa. Recuerda que la repetición activa es fundamental. <em>¡Ascolta e ripeti! <span class="traduccion-pequena">(¡Escucha y repite!)</span></em></p>
+        </section>
+
+        <!-- 8. PRONUNCIACIÓN -->
+        <section class="bg-white p-6 md:p-8 rounded-xl shadow-sm border border-gray-100">
+            <h2 class="text-2xl font-bold text-[#005a2c] border-b-2 border-[#CD212A] pb-2 mb-6 uppercase">8. Pronunciación: Elisión y Apóstrofo (L'apostrofo)</h2>
+            <div class="nota-dica">
+                <p>Ya has visto palabras como <em>l'amico, l'ora, un'amica, dell'acqua</em>. El apóstrofo (') en italiano se usa para un fenómeno llamado "elisión". Ocurre cuando dos vocales se encuentran al final de una palabra y al inicio de la siguiente. Para que el sonido sea más fluido, la primera vocal "cae" y se sustituye por el apóstrofo.</p>
+                <p class="mt-4">Esto es muy común con artículos y preposiciones articuladas antes de palabras que empiezan por vocal:</p>
+                <ul class="space-y-3 mt-4 text-sm">
+                    <li><strong>lo</strong> amico → <strong>l'</strong>amico</li>
+                    <li><strong>la</strong> amica → <strong>l'</strong>amica</li>
+                    <li><strong>una</strong> amica → <strong>un'</strong>amica (<strong>Atención:</strong> ¡solo con el femenino!)</li>
+                    <li><strong>di + lo</strong> albero → <strong>dello</strong> albero → <strong>dell'</strong>albero</li>
+                    <li><strong>su + la</strong> isola → <strong>sulla</strong> isola → <strong>sull'</strong>isola</li>
+                </ul>
+            </div>
+        </section>
+
+        <!-- 9. EXPRESIONES CULTURALES -->
+        <section class="bg-white p-6 md:p-8 rounded-xl shadow-sm border border-gray-100">
+            <h2 class="text-2xl font-bold text-[#005a2c] border-b-2 border-[#CD212A] pb-2 mb-6 uppercase">9. Expresiones Culturales: L'Aperitivo</h2>
+            <div class="bloco-cultural text-justify text-sm">
+                <p>Uno de los rituales sociales más queridos de la vida diaria italiana es el <strong>"aperitivo"</strong>. No se trata solo de una bebida antes de la cena. Es un momento de transición entre el final del trabajo y la hora de cenar, generalmente entre las 18:00 y las 21:00. Los italianos se encuentran con amigos en bares para relajarse y socializar. Al pedir una bebida (como un spritz, un prosecco o un vino), el bar ofrece una variedad de aperitivos (<em>stuzzichini</em>). En algunos lugares, es un pequeño plato con aceitunas y patatas fritas; en otros, puede ser un buffet completo con pastas, quesos y embutidos, llamado "apericena" (aperitivo + cena). Es una parte esencial de la rutina social y una excelente manera de terminar el día.</p>
+            </div>
+        </section>
+
+        <!-- 10. RESUMEN -->
+        <section class="bg-white p-6 md:p-8 rounded-xl shadow-sm border border-gray-100">
+            <h2 class="text-2xl font-bold text-[#005a2c] border-b-2 border-[#CD212A] pb-2 mb-6 uppercase">10. Resumen de la Clase 📑</h2>
+            <ul class="list-disc list-inside space-y-2 text-gray-700 text-sm">
+                <li>Esta clase integró todo el conocimiento del <strong>Módulo A1</strong> en una narrativa coherente.</li>
+                <li>Repasamos los principales verbos: <strong>essere, avere, andare, venire, verbos modales y reflexivos</strong>.</li>
+                <li>Repasamos el uso de <strong>artículos, posesivos, preposiciones y partitivos</strong> en contextos reales.</li>
+                <li>Ahora tienes una base sólida para describir tu día a día, tu entorno y tus relaciones personales.</li>
+                <li>¡Felicidades por completar el primer gran paso en tu viaje hacia la fluidez!</li>
+            </ul>
+        </section>
+
+        <!-- 11. DESAFÍO -->
+        <section class="bg-white p-6 md:p-8 rounded-xl shadow-sm border border-gray-100 text-center">
+            <h2 class="text-2xl font-bold text-[#005a2c] border-b-2 border-[#CD212A] pb-2 mb-6 uppercase tracking-wider">11. Desafío de la Clase 🚀</h2>
+            <p class="text-gray-700 mb-6 leading-relaxed max-w-3xl mx-auto">
+                ¡Este es tu mayor desafío hasta ahora! Escribe un pequeño párrafo (al menos 5 frases) describiendo <strong>tu día típico</strong>. Intenta usar el máximo de estructuras que aprendiste en este módulo: empieza con un verbo reflexivo para despertarte, di qué comes usando un partitivo, di a dónde vas y con qué medio de transporte, y termina hablando sobre algo que haces por la noche.
+            </p>
+            <div class="text-[#CD212A] font-bold text-3xl mb-2">¡In bocca al lupo!</div>
+        </section>
+
+        <!-- GABARITO FINAL -->
+        <section class="bg-gray-800 text-white p-8 rounded-xl shadow-lg border-t-4 border-[#3498db]">
+            <h2 class="text-xl font-bold text-[#3498db] mb-4 uppercase tracking-widest text-center md:text-left">Solucionario / Gabarito</h2>
+            <div class="grid grid-cols-1 md:grid-cols-2 gap-2 text-sm text-gray-300">
+                <div>1. vado</div>
+                <div>2. in</div>
+                <div>3. ti svegli</div>
+                <div>4. dell'</div>
+                <div>5. mio</div>
+                <div>6. ci sono</div>
+                <div>7. posso</div>
+                <div>8. Che ore sono? Sono le tre e mezza.</div>
+                <div>9. vengo</div>
+                <div>10. le loro</div>
+            </div>
+        </section>
+
+    </main>
+
+    <!-- FOOTER -->
+    <footer class="max-w-6xl mx-auto mt-12 mb-10 text-center text-sm text-gray-500">
+        <a href="https://espaco-liberdade.github.io/ESP-ITA" class="inline-block bg-[#3498db] text-white px-10 py-4 rounded-full font-bold shadow-lg hover:bg-[#2980b9] transition-all transform hover:-translate-y-1 mb-4">
+            Volver al Menú Principal
+        </a>
+        <p>© 2024 Pasaporte Italiano - Clase 10</p>
+    </footer>
+
+    <!-- SCRIPT DE AUDIO -->
+    <script>
+        let voices = [];
+        function loadVoices() {
+            voices = speechSynthesis.getVoices();
+        }
+        if (speechSynthesis.onvoiceschanged !== undefined) {
+            speechSynthesis.onvoiceschanged = loadVoices;
+        }
+        loadVoices();
+
+        function playAudio(text) {
+            speechSynthesis.cancel();
+            const utterance = new SpeechSynthesisUtterance(text);
+            utterance.lang = 'it-IT';
+            utterance.rate = 0.85;
+
+            const voice =
+                voices.find(v => v.lang === 'it-IT' && !v.localService && /Google|Premium|Enhanced|Siri/i.test(v.name)) ||
+                voices.find(v => v.lang === 'it-IT') ||
+                voices.find(v => v.lang.startsWith('it'));
+
+            if (voice) utterance.voice = voice;
+            speechSynthesis.speak(utterance);
+        }
+    </script>
+</body>
+</html>
